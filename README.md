@@ -2,7 +2,7 @@
 
 Учись программировать в Minecraft вместе с роботом Пикселем. Пиши команды на русском языке или на Python и сразу проверяй результат в игровом мире.
 
-**[Скачать лаунчер для Windows x64](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/latest/download/IY-Academy-Win64.zip)**  ·  **[Практикум для преподавателя (PDF)](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf)**  ·  [Все версии](https://github.com/IlyasYuskaev/IY-Academy-Download/releases)
+**[Скачать лаунчер для Windows x64](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/latest/download/IY-Academy-Win64.zip)**  ·  **[Практикум и все 34 команды (PDF)](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf)**  ·  [Все версии](https://github.com/IlyasYuskaev/IY-Academy-Download/releases)
 
 [![Пиксель и Хват у крана. Справа открыт редактор с командами ремонта](screenshots/crane.png)](screenshots/crane.png)
 
@@ -46,10 +46,12 @@
 
 <a href="https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf"><img align="right" width="133" src="screenshots/guide.png" alt="Обложка практикума для преподавателей"></a>
 
-**[Скачать практикум для преподавателя (PDF, 14 страниц A4)](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf)**
+**[Скачать практикум для преподавателя (PDF, 32 страницы A4)](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf)**
 
 - Как подготовить компьютеры и провести первый урок за 45 минут.
-- Примеры кода, схемы маршрутов и разбор ошибок.
+- Справочник всех 34 команд Пикселя на русском и Python с примерами и пояснениями (стр. 15–24).
+- Переменные, условия, циклы, списки и функции (стр. 25–28).
+- Названия 80 строительных блоков и итоговый проект «Аллея огней» (стр. 29–32).
 - План первой главы на 36 занятий.
 
 Для учеников распечатайте страницу 13. На странице 14 находятся ответы и схема проверки.
