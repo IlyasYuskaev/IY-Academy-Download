@@ -4,6 +4,10 @@
 
 **[Скачать лаунчер для Windows x64](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/latest/download/IY-Academy-Win64.zip)**
 
+**[Скачать практикум для преподавателя (PDF, 14 страниц A4)](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf)**
+
+Внутри – подготовка класса, сценарий первого урока на 45 минут, примеры кода и план первой главы на 36 занятий. Для учеников распечатайте страницу 13. Ответы находятся на странице 14.
+
 [Все версии и описание обновлений](https://github.com/IlyasYuskaev/IY-Academy-Download/releases)
 
 ## Как начать
