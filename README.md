@@ -1,16 +1,28 @@
 # I.Y Академия
 
-Учись программировать в Minecraft вместе с роботом Пикселем. Начни с команд на русском языке, а затем попробуй Python. Пиксель покажет результат программы прямо на карте.
+Учись программировать в Minecraft вместе с роботом Пикселем. Пиши команды на русском языке или на Python и сразу проверяй результат в игровом мире.
 
-**[Скачать лаунчер для Windows x64](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/latest/download/IY-Academy-Win64.zip)**
+**[Скачать лаунчер для Windows x64](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/latest/download/IY-Academy-Win64.zip)**  ·  **[Практикум для преподавателя (PDF)](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf)**  ·  [Все версии](https://github.com/IlyasYuskaev/IY-Academy-Download/releases)
 
-**[Скачать практикум для преподавателя (PDF, 14 страниц A4)](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf)**
+[![Пиксель и Хват у крана. Справа открыт редактор с командами ремонта](screenshots/crane.png)](screenshots/crane.png)
 
-Внутри – подготовка класса, сценарий первого урока на 45 минут, примеры кода и план первой главы на 36 занятий. Для учеников распечатайте страницу 13. Ответы находятся на странице 14.
+*«Кран на паузе». Как перенести золото через камень и опустить на зелёную плиту? Напиши программу для крана и проверь её по шагам.*
 
-[Все версии и описание обновлений](https://github.com/IlyasYuskaev/IY-Academy-Download/releases)
+## Скриншоты игры
+
+Нажми на снимок, чтобы рассмотреть его в полном размере.
+
+| Маршрут «Четыре угла» | Карта путешествий по островам |
+| :---: | :---: |
+| [![Пиксель на площадке с тремя цветными метками](screenshots/pixel.png)](screenshots/pixel.png) | [![Первая глава с островами и выбором заданий по F9](screenshots/islands.png)](screenshots/islands.png) |
+| **Полёт к Луне** | **Погружение в океан** |
+| [![Корабль летит от Земли к Луне](screenshots/space.png)](screenshots/space.png) | [![Подводный аппарат над освещённой площадкой у рифа](screenshots/ocean.png)](screenshots/ocean.png) |
+| **Гардероб Пикселя** | **Питомцы** |
+| [![Примерочная с Пикселем и выбором аксессуаров](screenshots/wardrobe.png)](screenshots/wardrobe.png) | [![Дракон Уголёк и другие питомцы из коллекции «Мифы»](screenshots/pets.png)](screenshots/pets.png) |
 
 ## Как начать
+
+[![Вход в Академию с выбором ника ученика](screenshots/launcher.png)](screenshots/launcher.png)
 
 1. Распакуй архив в свою папку и запусти `IY-Academy.exe`.
 2. Выбери ник. При первом запуске понадобится интернет для загрузки игровых файлов.
@@ -29,6 +41,20 @@
 ```
 
 До запуска попробуй угадать, где остановится Пиксель. Нажимай **Шаг**, чтобы проверить каждую команду. Затем измени одно число и сравни маршрут.
+
+## Преподавателям
+
+<a href="https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf"><img align="right" width="133" src="screenshots/guide.png" alt="Обложка практикума для преподавателей"></a>
+
+**[Скачать практикум для преподавателя (PDF, 14 страниц A4)](https://github.com/IlyasYuskaev/IY-Academy-Download/releases/download/v0.3.0.4/IY-Academy-Teacher.pdf)**
+
+- Как подготовить компьютеры и провести первый урок за 45 минут.
+- Примеры кода, схемы маршрутов и разбор ошибок.
+- План первой главы на 36 занятий.
+
+Для учеников распечатайте страницу 13. На странице 14 находятся ответы и схема проверки.
+
+<br clear="right">
 
 ## Как обновиться
 
